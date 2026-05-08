@@ -1,0 +1,82 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background: #eeeded;
+}
+.container {
+  border: 1px solid #7e43d1;
+  border-radius: 5px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  background: #e0dee0;
+  box-shadow: 2px 2px 7px #a8a7a8;
+  position: relative;
+}
+h1{
+  position: relative;
+  font-family: monospace;
+  color: #554958;
+}
+h1 span{
+  border-bottom: 2px solid #7e43d1;
+  position: absolute;
+  left: 30px;
+  top: 25px;
+}
+.genpassword {
+  background: #ffffff;
+  border-radius: 5px;
+  padding: 5px 8px;
+  display: flex;
+  justify-content: space-between;
+  margin: 70px 0 10px 0;
+}
+.genpassword input {
+  padding: 8px 0;
+  font-size: 16px;
+  font-weight: 500;
+  width: 300px;
+  border: 0;
+  outline: 0;
+  font-family: monospace;
+  color: #554958;
+}
+.genpassword button {
+  padding: 9px;
+  font-size: 16px;
+  background: #ffffff;
+  border: 0;
+  color: #7e43d1;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.generatePassword{
+  padding: 9px 15px;
+  border-radius: 5px;
+  border: 1px solid #7e43d1;
+  color: #ffffff;
+  background: #7e43d1;
+  display: flex;
+  gap: 5px;
+  width: 100px;
+}
+.generatePassword:hover{
+  background: #ebe8e8;
+  border: 1px solid #7e43d1;
+  color: #7e43d1;
+}
+p{
+  font-size: 17px;
+  color: #554958;
+  margin: 20px 0 0 0 ;
+}

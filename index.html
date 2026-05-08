@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="fontawesome/css/all.css">
+    <link rel="stylesheet" href="style.css" />
+    <title>Generate Password</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>
+        Generate <br />
+        <span>Password</span>
+      </h1>
+
+      <div class="genpassword">
+        <input type="text" name="" placeholder="Password" id="password"  />
+        <button class="clear" onclick="clearPassword()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <button onclick="genPassword()" class="generatePassword"><i class="fa-solid fa-bolt-lightning"></i>Generate</button>
+      
+      <p>click the generate button to generate your password!!..
+      </p>
+
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
