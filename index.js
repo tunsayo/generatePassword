@@ -16,3 +16,8 @@ const genPassword = () => {
 const clearPassword = () => {
   passwordbox.value = "";
 };
+
+const copyPassword = () => {
+  passwordbox.select();
+  document.execCommand("copy");
+}

@@ -38,7 +38,7 @@ h1 span{
   padding: 5px 8px;
   display: flex;
   justify-content: space-between;
-  margin: 70px 0 10px 0;
+  margin: 50px 0 15px 0;
 }
 .genpassword input {
   padding: 8px 0;
@@ -60,6 +60,10 @@ h1 span{
   align-items: center;
   cursor: pointer;
 }
+.button-wrapper{
+  display: flex;
+  justify-content: space-between;
+}
 .generatePassword{
   padding: 9px 15px;
   border-radius: 5px;
@@ -68,12 +72,25 @@ h1 span{
   background: #7e43d1;
   display: flex;
   gap: 5px;
-  width: 100px;
 }
 .generatePassword:hover{
-  background: #ebe8e8;
+  background: transparent;
   border: 1px solid #7e43d1;
   color: #7e43d1;
+}
+.copyPassword{
+  padding: 9px 15px;
+  border-radius: 5px;
+  border: 1px solid #7e43d1;
+  color: #7e43d1;
+  background: transparent;
+  display: flex;
+  gap: 5px;
+}
+.copyPassword:hover{
+  background: #7e43d1;
+  border: 1px solid #7e43d1;
+  color: #ffffff;
 }
 p{
   font-size: 17px;
